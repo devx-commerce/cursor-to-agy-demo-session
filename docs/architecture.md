@@ -12,3 +12,4 @@ Branch app / customer portal → `api/` (HTTP) → `lending/` (pure domain) → 
 | `lending/audit.py` | Append-only decision trail |
 
 The internal API is also exposed to coding agents as a read-only MCP server (`tools/loan_api_mcp.py`).
+KYC status is exposed through a second MCP server that requires OAuth sign-in (`tools/kyc_vault_mcp.py`, workshop demo).
