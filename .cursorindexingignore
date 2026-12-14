@@ -1,0 +1,3 @@
+# Readable on request, but keep out of the codebase index
+fixtures/
+docs/adr/

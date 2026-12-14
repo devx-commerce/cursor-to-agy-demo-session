@@ -1,0 +1,6 @@
+{
+  "install": "python -m pip install -r requirements-dev.txt",
+  "terminals": [
+    { "name": "api", "command": "python -m api.server", "description": "Loan Origination API and calculator on :8000" }
+  ]
+}

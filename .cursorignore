@@ -1,0 +1,6 @@
+# Never let the AI read these
+.env
+.env.*
+secrets/
+*.pem
+audit.log.jsonl

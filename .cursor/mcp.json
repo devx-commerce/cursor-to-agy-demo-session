@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "loan-api": {
+      "url": "http://127.0.0.1:8001/mcp"
+    },
+    "repo-docs": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "./docs"]
+    },
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": { "Authorization": "Bearer ${env:GITHUB_PERSONAL_ACCESS_TOKEN}" }
+    },
+    "los-postgres": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "${env:LOS_READONLY_DB_URL}"]
+    },
+    "credit-bureau-sandbox": {
+      "url": "http://127.0.0.1:8002/sse"
+    }
+  }
+}
