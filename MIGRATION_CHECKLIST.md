@@ -30,3 +30,12 @@ Tick each row after you check it in Antigravity. "Auto" = `/migrate-agent-settin
 1. Your admin has turned **MCP servers** on and added the server to **Allowed server configuration** (Gemini Enterprise console).
 2. The `migrated-settings` plugin is **enabled** in **Customizations > Installed** (it starts disabled if a server needs a token).
 3. You approve the first tool call (MCP tools default to **Ask**).
+
+## OAuth MCP lab: `kyc-vault`
+`kyc-vault` (`tools/kyc_vault_mcp.py`, port 8003) needs a sign-in before its tools work.
+
+| Step | What to check | Done |
+|---|---|---|
+| 1 | After `/migrate-agent-settings`, `kyc-vault` is in the plugin's `mcp_config.json`. Move it to `~/.gemini/config/mcp_config.json` (**Settings > Customizations > Open MCP Config**) and refresh | ☐ |
+| 2 | Admin allowlist without `kyc-vault` (`admin/ge-mcp-allowlist.json`): it shows **Blocked by Admin Policy**. Paste `admin/ge-mcp-allowlist.with-kyc-vault.json` and save: it unblocks | ☐ |
+| 3 | `kyc-vault` shows **Auth Needed**. **Authenticate**, sign in on the LOS page, paste the code back. `whoami` and `get_kyc_status` appear | ☐ |
