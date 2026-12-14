@@ -1,0 +1,4 @@
+Cursor Memories are also stored in app settings, not files. Typical examples a team has:
+- "The team uses unittest, not pytest."
+- "Ticket IDs look like LOS-1234 and go at the start of commit messages."
+If you rely on Memories, copy them into AGENTS.md or a rule by hand after migrating.
